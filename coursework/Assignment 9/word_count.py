@@ -1,4 +1,4 @@
-"""Read a text file and count each distinct whitespace-separated word."""
+#Read a text file and count each distinct whitespace-separated word.
 
 
 def main():
